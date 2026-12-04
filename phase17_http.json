@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "calls": 64,
+  "workers": 4,
+  "seconds": 0.6876895859995784,
+  "calls_per_second": 93.06524528355914,
+  "p95_ms": 120.79348899987963,
+  "p99_ms": 240.16136699992785,
+  "login_ms": 105.65731499991671,
+  "errors": 0,
+  "security_evidence_valid": true,
+  "admission": {
+    "capacity": 20,
+    "active": 0,
+    "peak": 5,
+    "rejected": 0
+  },
+  "scope": "Loopback HTTP with one shared authenticated customer; login separately timed; excludes ASR."
+}

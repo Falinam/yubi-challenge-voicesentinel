@@ -1,0 +1,4 @@
+# Phase 7: explanations and evidence
+Run `python -m unittest discover -v` then `python -m src.live` and open http://127.0.0.1:8765/ manually. Audit a synthetic transcript, request a transfer, then verify or export the audit chain.
+The explanation decomposes the strongest non-normal class versus normal log-odds into exact additive TF-IDF feature terms and prior. Feature ablation is in vector space, not a natural-language rewrite or a causal claim. Probabilities remain uncalibrated.
+The SHA-256 chain retains 128 records per session, with a rolling checkpoint. It does not store raw transcripts or account/request identifiers. An attacker able to rewrite the entire chain and checkpoint can forge it; production requires durable storage and an externally authenticated anchor. No real transactions are executed. Browser not tested. No third-party dependencies.

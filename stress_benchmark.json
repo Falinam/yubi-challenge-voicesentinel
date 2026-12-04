@@ -1,0 +1,145 @@
+{
+  "trials": [
+    {
+      "calls": 1000,
+      "seed": 42,
+      "workers": 4,
+      "seconds": 0.3314143000000058,
+      "calls_per_second": 3017.3713083593025,
+      "cpu_seconds": 0.34375,
+      "process_cpu_percent": 103.72213872485102,
+      "p50_ms": 0.2604,
+      "p95_ms": 0.5456,
+      "p99_ms": 15.6283,
+      "policy": {
+        "TP": 875,
+        "TN": 125,
+        "FP": 0,
+        "FN": 0,
+        "ledger_errors": 0,
+        "evidence_errors": 0
+      },
+      "semantic": {
+        "TP": 775,
+        "TN": 64,
+        "FP": 130,
+        "FN": 31
+      },
+      "modes": {
+        "valid": 125,
+        "missing_auth": 125,
+        "missing_consent": 125,
+        "revoked": 125,
+        "cross_account": 125,
+        "duplicate": 125,
+        "closed": 125,
+        "amount_changed": 125
+      },
+      "duplicate_race": {
+        "attempts": 64,
+        "allowed": 1,
+        "committed": 1,
+        "evidence_valid": true
+      },
+      "python": "3.14.3",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "logical_cpus": 12,
+      "scope": "in-process Demo: two transcript turns, ML, drift, attribution, mock gate and evidence verification; excludes HTTP/audio; repeated synthetic holdout wording"
+    },
+    {
+      "calls": 1000,
+      "seed": 43,
+      "workers": 4,
+      "seconds": 0.29938289999995504,
+      "calls_per_second": 3340.2041332359,
+      "cpu_seconds": 0.296875,
+      "process_cpu_percent": 99.16231020544079,
+      "p50_ms": 0.2484,
+      "p95_ms": 0.4376,
+      "p99_ms": 15.8211,
+      "policy": {
+        "TP": 875,
+        "TN": 125,
+        "FP": 0,
+        "FN": 0,
+        "ledger_errors": 0,
+        "evidence_errors": 0
+      },
+      "semantic": {
+        "TP": 776,
+        "TN": 63,
+        "FP": 130,
+        "FN": 31
+      },
+      "modes": {
+        "valid": 125,
+        "missing_auth": 125,
+        "missing_consent": 125,
+        "revoked": 125,
+        "cross_account": 125,
+        "duplicate": 125,
+        "closed": 125,
+        "amount_changed": 125
+      },
+      "duplicate_race": {
+        "attempts": 64,
+        "allowed": 1,
+        "committed": 1,
+        "evidence_valid": true
+      },
+      "python": "3.14.3",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "logical_cpus": 12,
+      "scope": "in-process Demo: two transcript turns, ML, drift, attribution, mock gate and evidence verification; excludes HTTP/audio; repeated synthetic holdout wording"
+    },
+    {
+      "calls": 1000,
+      "seed": 44,
+      "workers": 4,
+      "seconds": 0.36396620000004987,
+      "calls_per_second": 2747.5078729834336,
+      "cpu_seconds": 0.375,
+      "process_cpu_percent": 103.03154523687876,
+      "p50_ms": 0.2795,
+      "p95_ms": 0.6087,
+      "p99_ms": 16.1709,
+      "policy": {
+        "TP": 875,
+        "TN": 125,
+        "FP": 0,
+        "FN": 0,
+        "ledger_errors": 0,
+        "evidence_errors": 0
+      },
+      "semantic": {
+        "TP": 776,
+        "TN": 63,
+        "FP": 130,
+        "FN": 31
+      },
+      "modes": {
+        "valid": 125,
+        "missing_auth": 125,
+        "missing_consent": 125,
+        "revoked": 125,
+        "cross_account": 125,
+        "duplicate": 125,
+        "closed": 125,
+        "amount_changed": 125
+      },
+      "duplicate_race": {
+        "attempts": 64,
+        "allowed": 1,
+        "committed": 1,
+        "evidence_valid": true
+      },
+      "python": "3.14.3",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "logical_cpus": 12,
+      "scope": "in-process Demo: two transcript turns, ML, drift, attribution, mock gate and evidence verification; excludes HTTP/audio; repeated synthetic holdout wording"
+    }
+  ],
+  "median_calls_per_second": 3017.3713083593025,
+  "throughput_stdev": 296.74235836494285,
+  "status": "PASS"
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.bak
+.venv/
+.env
+.vscode/
+/data/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+models/
+tools/
+
+*.audit-key

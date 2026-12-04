@@ -1,0 +1,2 @@
+# Phase 11
+Professional live UI, filtered features, expanded synthetic corpus and temperature scaling. No new dependencies. Calibration selects temperature by minimum multiclass log loss on 30 separate synthetic examples. Held-out log loss and Brier improve, ECE worsens slightly; binary accuracy decreases relative to Phase 10. Existing safety gate unchanged. JavaScript syntax and Python suite checked; browser rendering/microphone and Docker not verified. Historical 100k integrated benchmark is explicitly renamed; rerun with current model. No claim of real-world calibration.

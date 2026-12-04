@@ -1,0 +1,347 @@
+test_http_routes (tests.test_analytics.TestAnalytics.test_http_routes) ... 127.0.0.1 - - [04/Dec/2026 17:46:35] "GET /?utm_source=test HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:35] "GET /analytics?x=1 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:35] "GET /benchmarks HTTP/1.1" 200 -
+ok
+test_missing (tests.test_analytics.TestAnalytics.test_missing) ... ok
+test_nonfinite (tests.test_analytics.TestAnalytics.test_nonfinite) ... ok
+test_valid_and_invalid (tests.test_analytics.TestAnalytics.test_valid_and_invalid) ... ok
+test_calibration_loss (tests.test_calibration.TestCalibration.test_calibration_loss) ... ok
+test_disjoint_three_way (tests.test_calibration.TestCalibration.test_disjoint_three_way) ... ok
+test_stopwords_negation (tests.test_calibration.TestCalibration.test_stopwords_negation) ... ok
+test_admission (tests.test_concurrency.TestConcurrency.test_admission) ... ok
+test_http_overload (tests.test_concurrency.TestConcurrency.test_http_overload) ... 127.0.0.1 - - [04/Dec/2026 17:46:36] "GET / HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 38200)
+Traceback (most recent call last):
+  File "/mnt/data/phase18_work/yubi-challenge-voicesentinel/src/secure_live.py", line 86, in _serve
+    try: self.finish_request(request,address)
+         ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/server.py", line 436, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/server.py", line 424, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/mnt/data/phase18_work/yubi-challenge-voicesentinel/src/live.py", line 79, in do_GET
+    body=Path(__file__).with_name(page).read_bytes(); self.send_response(200); self.send_header('Content-Type','text/html; charset=utf-8'); self.send_header('Content-Length',str(len(body))); self.end_headers(); self.wfile.write(body)
+                                                                                                                                                                                                                   ~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+ok
+test_process_race (tests.test_concurrency.TestConcurrency.test_process_race) ... ok
+test_revocation_order (tests.test_concurrency.TestConcurrency.test_revocation_order) ... ok
+test_benchmark (tests.test_drift.TestDrift.test_benchmark) ... ok
+test_divergence (tests.test_drift.TestDrift.test_divergence) ... ok
+test_invalid (tests.test_drift.TestDrift.test_invalid) ... ok
+test_persistent (tests.test_drift.TestDrift.test_persistent) ... ok
+test_session_and_speaker_isolation (tests.test_drift.TestDrift.test_session_and_speaker_isolation) ... ok
+test_stable (tests.test_drift.TestDrift.test_stable) ... ok
+test_external_checkpoint (tests.test_durable_audit.TestDurableAudit.test_external_checkpoint) ... ok
+test_ledger_tamper (tests.test_durable_audit.TestDurableAudit.test_ledger_tamper) ... ok
+test_missing_key (tests.test_durable_audit.TestDurableAudit.test_missing_key) ... ok
+test_payload_tamper (tests.test_durable_audit.TestDurableAudit.test_payload_tamper) ... ok
+test_restart (tests.test_durable_audit.TestDurableAudit.test_restart) ... ok
+test_rollback (tests.test_durable_audit.TestDurableAudit.test_rollback) ... ok
+test_security (tests.test_durable_audit.TestDurableAudit.test_security) ... ok
+test_tail_deletion (tests.test_durable_audit.TestDurableAudit.test_tail_deletion) ... ok
+test_counterfactual (tests.test_explain.TestExplanation.test_counterfactual) ... ok
+test_exact_log_odds (tests.test_explain.TestExplanation.test_exact_log_odds) ... ok
+test_integration (tests.test_explain.TestExplanation.test_integration) ... ok
+test_isolation (tests.test_explain.TestExplanation.test_isolation) ... ok
+test_tamper (tests.test_explain.TestExplanation.test_tamper) ... ok
+test_truncation (tests.test_explain.TestExplanation.test_truncation) ... ok
+test_bool_amount (tests.test_gate.TestGate.test_bool_amount) ... ok
+test_concurrent_duplicate (tests.test_gate.TestGate.test_concurrent_duplicate) ... ok
+test_random_oracle (tests.test_gate.TestGate.test_random_oracle) ... ok
+test_untrusted_and_order (tests.test_gate.TestGate.test_untrusted_and_order) ... ok
+test_bounds (tests.test_hardened.HardenedTests.test_bounds) ... ok
+test_durable_workload (tests.test_hardened.HardenedTests.test_durable_workload) ... ok
+test_http_workload (tests.test_hardened.HardenedTests.test_http_workload) ... ok
+test_invalid (tests.test_live.TestLive.test_invalid) ... ok
+test_mock_controls (tests.test_live.TestLive.test_mock_controls) ... ok
+test_no_match_not_safe (tests.test_live.TestLive.test_no_match_not_safe) ... ok
+test_rule (tests.test_live.TestLive.test_rule) ... ok
+test_transcript_never_authenticates (tests.test_live.TestLive.test_transcript_never_authenticates) ... ok
+test_benchmark (tests.test_ml.TestML.test_benchmark) ... ok
+test_disjoint (tests.test_ml.TestML.test_disjoint) ... ok
+test_distribution (tests.test_ml.TestML.test_distribution) ... ok
+test_gate_independent (tests.test_ml.TestML.test_gate_independent) ... ok
+test_unknown_abstains (tests.test_ml.TestML.test_unknown_abstains) ... ok
+test_controls (tests.test_persistence.TestPersistence.test_controls) ... ok
+test_cross_session_duplicate (tests.test_persistence.TestPersistence.test_cross_session_duplicate) ... ok
+test_demo_integration (tests.test_persistence.TestPersistence.test_demo_integration) ... ok
+test_fault_rollback (tests.test_persistence.TestPersistence.test_fault_rollback) ... ok
+test_integrity (tests.test_persistence.TestPersistence.test_integrity) ... ok
+test_process_crash (tests.test_persistence.TestPersistence.test_process_crash) ... ok
+test_race (tests.test_persistence.TestPersistence.test_race) ... ok
+test_restart (tests.test_persistence.TestPersistence.test_restart) ... ok
+test_bad_password (tests.test_security.TestSecurity.test_bad_password) ... 127.0.0.1 - - [04/Dec/2026 17:46:39] "POST /login HTTP/1.1" 401 -
+ok
+test_customer_flow_and_auditor (tests.test_security.TestSecurity.test_customer_flow_and_auditor) ... 127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /session HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /evidence HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /action HTTP/1.1" 403 -
+ok
+test_expiry (tests.test_security.TestSecurity.test_expiry) ... 127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /session HTTP/1.1" 401 -
+ok
+test_logout (tests.test_security.TestSecurity.test_logout) ... 127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /logout HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /session HTTP/1.1" 401 -
+ok
+test_no_plaintext (tests.test_security.TestSecurity.test_no_plaintext) ... ok
+test_owner_and_account (tests.test_security.TestSecurity.test_owner_and_account) ... 127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /session HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /state HTTP/1.1" 403 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /action HTTP/1.1" 403 -
+ok
+test_role_denial (tests.test_security.TestSecurity.test_role_denial) ... 127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /session HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /action HTTP/1.1" 403 -
+ok
+test_unauthenticated (tests.test_security.TestSecurity.test_unauthenticated) ... 127.0.0.1 - - [04/Dec/2026 17:46:40] "POST /session HTTP/1.1" 401 -
+ok
+test_adapter (tests.test_speech.SpeechTests.test_adapter) ... ok
+test_bad_encoding (tests.test_speech.SpeechTests.test_bad_encoding) ... ok
+test_invalid (tests.test_speech.SpeechTests.test_invalid) ... ok
+test_missing_backend (tests.test_speech.SpeechTests.test_missing_backend) ... ok
+test_role (tests.test_speech.SpeechTests.test_role) ... ok
+test_timeout (tests.test_speech.SpeechTests.test_timeout) ... ok
+test_valid (tests.test_speech.SpeechTests.test_valid) ... ok
+test_integrated (tests.test_stress.TestStress.test_integrated) ... ok
+test_invalid (tests.test_stress.TestStress.test_invalid) ... ok
+test_quantile (tests.test_stress.TestStress.test_quantile) ... ok
+test_race (tests.test_stress.TestStress.test_race) ... ok
+test_all_mutations (tests.test_twin.TestTwin.test_all_mutations) ... ok
+test_original_unchanged (tests.test_twin.TestTwin.test_original_unchanged) ... ok
+test_seeded_workload (tests.test_twin.TestTwin.test_seeded_workload) ... ok
+test_bounded_model (tests.test_verify.TestVerifier.test_bounded_model) ... ok
+test_depth_validation (tests.test_verify.TestVerifier.test_depth_validation) ... ok
+test_mutation_detected (tests.test_verify.TestVerifier.test_mutation_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 81 tests in 5.904s
+
+OK
+{
+  "trials": [
+    {
+      "calls": 1000,
+      "seed": 42,
+      "workers": 4,
+      "seconds": 0.26465987899999277,
+      "calls_per_second": 3778.4344335773967,
+      "cpu_seconds": 0.2664968449999999,
+      "process_cpu_percent": 100.69408555877379,
+      "p50_ms": 0.216175,
+      "p95_ms": 0.442776,
+      "p99_ms": 12.633718,
+      "policy": {
+        "TP": 875,
+        "TN": 125,
+        "FP": 0,
+        "FN": 0,
+        "ledger_errors": 0,
+        "evidence_errors": 0
+      },
+      "semantic": {
+        "TP": 775,
+        "TN": 64,
+        "FP": 130,
+        "FN": 31
+      },
+      "modes": {
+        "valid": 125,
+        "missing_auth": 125,
+        "missing_consent": 125,
+        "revoked": 125,
+        "cross_account": 125,
+        "duplicate": 125,
+        "closed": 125,
+        "amount_changed": 125
+      },
+      "duplicate_race": {
+        "attempts": 64,
+        "allowed": 1,
+        "committed": 1,
+        "evidence_valid": true
+      },
+      "python": "3.13.5",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "logical_cpus": 5,
+      "scope": "in-process Demo: two transcript turns, ML, drift, attribution, mock gate and evidence verification; excludes HTTP/audio; repeated synthetic holdout wording"
+    },
+    {
+      "calls": 1000,
+      "seed": 43,
+      "workers": 4,
+      "seconds": 0.3111022439999971,
+      "calls_per_second": 3214.377328631578,
+      "cpu_seconds": 0.31258882900000007,
+      "process_cpu_percent": 100.47784451210934,
+      "p50_ms": 0.215504,
+      "p95_ms": 0.45181,
+      "p99_ms": 16.890893,
+      "policy": {
+        "TP": 875,
+        "TN": 125,
+        "FP": 0,
+        "FN": 0,
+        "ledger_errors": 0,
+        "evidence_errors": 0
+      },
+      "semantic": {
+        "TP": 776,
+        "TN": 63,
+        "FP": 130,
+        "FN": 31
+      },
+      "modes": {
+        "valid": 125,
+        "missing_auth": 125,
+        "missing_consent": 125,
+        "revoked": 125,
+        "cross_account": 125,
+        "duplicate": 125,
+        "closed": 125,
+        "amount_changed": 125
+      },
+      "duplicate_race": {
+        "attempts": 64,
+        "allowed": 1,
+        "committed": 1,
+        "evidence_valid": true
+      },
+      "python": "3.13.5",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "logical_cpus": 5,
+      "scope": "in-process Demo: two transcript turns, ML, drift, attribution, mock gate and evidence verification; excludes HTTP/audio; repeated synthetic holdout wording"
+    },
+    {
+      "calls": 1000,
+      "seed": 44,
+      "workers": 4,
+      "seconds": 0.2584935719999919,
+      "calls_per_second": 3868.5681514743096,
+      "cpu_seconds": 0.2602936840000001,
+      "process_cpu_percent": 100.69638559523185,
+      "p50_ms": 0.214462,
+      "p95_ms": 0.416016,
+      "p99_ms": 5.56295,
+      "policy": {
+        "TP": 875,
+        "TN": 125,
+        "FP": 0,
+        "FN": 0,
+        "ledger_errors": 0,
+        "evidence_errors": 0
+      },
+      "semantic": {
+        "TP": 776,
+        "TN": 63,
+        "FP": 130,
+        "FN": 31
+      },
+      "modes": {
+        "valid": 125,
+        "missing_auth": 125,
+        "missing_consent": 125,
+        "revoked": 125,
+        "cross_account": 125,
+        "duplicate": 125,
+        "closed": 125,
+        "amount_changed": 125
+      },
+      "duplicate_race": {
+        "attempts": 64,
+        "allowed": 1,
+        "committed": 1,
+        "evidence_valid": true
+      },
+      "python": "3.13.5",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "logical_cpus": 5,
+      "scope": "in-process Demo: two transcript turns, ML, drift, attribution, mock gate and evidence verification; excludes HTTP/audio; repeated synthetic holdout wording"
+    }
+  ],
+  "median_calls_per_second": 3778.4344335773967,
+  "throughput_stdev": 354.553742384571,
+  "status": "PASS"
+}
+{
+  "status": "PASS",
+  "calls": 128,
+  "workers": 4,
+  "seed": 42,
+  "seconds": 0.7433260049999859,
+  "calls_per_second": 172.19900708303945,
+  "p50_ms": 6.540567000001829,
+  "p95_ms": 83.05847399999777,
+  "p99_ms": 188.91063099999883,
+  "cpu_seconds": 0.4605790569999999,
+  "process_cpu_percent": 61.96191898331455,
+  "peak_process_rss_bytes": 102649856,
+  "database_bytes": 495616,
+  "evidence_records": 672,
+  "commits": 32,
+  "expected_commits": 32,
+  "policy": {
+    "TP": 112,
+    "TN": 16,
+    "FP": 0,
+    "FN": 0,
+    "ledger_errors": 0,
+    "evidence_errors": 0
+  },
+  "semantic": {
+    "TN": 9,
+    "TP": 100,
+    "FP": 14,
+    "FN": 5
+  },
+  "integrity": {
+    "sqlite": "ok",
+    "foreign_key_errors": 0,
+    "missing_audit": 0,
+    "orphan_audit": 0
+  },
+  "integrity_seconds": 0.002537469999992936,
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "logical_cpus": 5,
+  "scope": "Persistent in-process synthetic sessions; two transcript turns, ML/XAI/drift, mock controls, HMAC and per-session replay. Excludes HTTP/login/ASR. RSS lifetime peak. Global integrity timed separately."
+}
+{
+  "status": "PASS",
+  "calls": 16,
+  "workers": 4,
+  "seconds": 0.21250054700000476,
+  "calls_per_second": 75.29392383163909,
+  "p95_ms": 164.24411200000577,
+  "p99_ms": 164.24411200000577,
+  "login_ms": 105.10494300000062,
+  "errors": 0,
+  "security_evidence_valid": true,
+  "admission": {
+    "capacity": 20,
+    "active": 0,
+    "peak": 5,
+    "rejected": 0
+  },
+  "scope": "Loopback HTTP with one shared authenticated customer; login separately timed; excludes ASR."
+}
+Sample evaluation elapsed: 11.474 seconds

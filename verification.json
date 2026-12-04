@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "depth": 7,
+  "states": 230,
+  "transitions": 3750,
+  "allowed_transfers": 44,
+  "seconds": 0.0934,
+  "counterexample": null,
+  "scope": "finite alphabet, single session, sequential traces, representative state merging"
+}

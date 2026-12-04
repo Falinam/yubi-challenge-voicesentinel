@@ -1,0 +1,7 @@
+# Phase 14: concurrency hardening
+
+The authenticated HTTP server uses a fixed worker pool (8 workers by default), with admission capped at 24 accepted connections (8 running plus up to 16 additional). Excess connections receive best-effort HTTP 503 with Retry-After. The OS listen backlog is separately bounded. Socket inactivity timeout is 10 seconds, not a total request deadline. The single-node SQLite ledger continues to serialize writes with BEGIN IMMEDIATE and a unique (account, request) key.
+
+Run `python -m unittest discover -v` and `python -m src.concurrency --attempts 1000 --workers 8 --output phase14_concurrency.json`. The benchmark prepares synthetic authorized sessions before timing the duplicate race, uses a disposable database, and separately exercises spawned processes against another database. It is not an HTTP or real-call benchmark. The tests check overload responses, admission accounting, revoke/transfer ordering and process uniqueness.
+
+Limitations: session cache remains bounded at 256 without eviction; tokens remain process-local; admitted requests can complete after logout. No distributed ledger, total request deadline, production identity service, or peak RAM measurement is provided. Persistent audit export remains unpaginated. SQLite serializes writers. Existing full-scale benchmark measures the older in-memory engine, not this path. No real money is moved.

@@ -1,0 +1,14 @@
+{
+  "first": "ALLOW",
+  "restored_commits": 1,
+  "restored_consent": null,
+  "duplicate": "BLOCK",
+  "duplicate_reason": "duplicate request",
+  "integrity": {
+    "sqlite": "ok",
+    "foreign_key_errors": 0,
+    "missing_audit": 0,
+    "orphan_audit": 0
+  },
+  "seconds": 0.015218494999999166
+}

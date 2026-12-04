@@ -1,0 +1,11 @@
+# Before the freeze
+- [ ] Run run.bat and confirm all tests/benchmarks pass on your machine.
+- [ ] Run persistent 100k workload and record actual scope, metrics and environment; update report honestly.
+- [ ] Verify authenticated dashboard, optional speech and persistent audit.
+- [ ] Pin Docker base image digest and measure full build/run under 180 seconds.
+- [ ] Fill candidate name, institution/roll, GitHub URL; keep report <=800 words.
+- [ ] Confirm SHA self-reference convention with coordinator.
+- [ ] Review AI assistance log and understand source for live defense.
+- [ ] Exclude credentials, audit keys, databases, downloaded binaries/models and private logs from Git.
+- [ ] Push before official Sunday 5 PM IST cutoff; verify remote commit and access.
+- [ ] Submit exact frozen SHA, URL, PS4 title, candidate name and roll; no post-cutoff changes.

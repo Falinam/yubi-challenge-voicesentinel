@@ -1,0 +1,12 @@
+.git
+__pycache__
+**/__pycache__
+.venv
+*.bak
+data/
+*.sqlite3*
+
+models/
+tools/
+
+*.audit-key

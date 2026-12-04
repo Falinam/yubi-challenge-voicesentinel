@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "calls": 128,
+  "workers": 4,
+  "seed": 42,
+  "seconds": 2.7210036000000173,
+  "calls_per_second": 47.04146661180426,
+  "p50_ms": 29.31829999999991,
+  "p95_ms": 234.99770000000808,
+  "p99_ms": 902.0089999999072,
+  "cpu_seconds": 2.515625,
+  "process_cpu_percent": 92.45210112915632,
+  "peak_process_rss_bytes": 31961088,
+  "database_bytes": 499712,
+  "evidence_records": 672,
+  "commits": 32,
+  "expected_commits": 32,
+  "policy": {
+    "TP": 112,
+    "TN": 16,
+    "FP": 0,
+    "FN": 0,
+    "ledger_errors": 0,
+    "evidence_errors": 0
+  },
+  "semantic": {
+    "TN": 9,
+    "TP": 100,
+    "FP": 14,
+    "FN": 5
+  },
+  "integrity": {
+    "sqlite": "ok",
+    "foreign_key_errors": 0,
+    "missing_audit": 0,
+    "orphan_audit": 0
+  },
+  "integrity_seconds": 0.006725999999957821,
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "logical_cpus": 12,
+  "scope": "Persistent in-process synthetic sessions; two transcript turns, ML/XAI/drift, mock controls, HMAC and per-session replay. Excludes HTTP/login/ASR. RSS lifetime peak. Global integrity timed separately."
+}

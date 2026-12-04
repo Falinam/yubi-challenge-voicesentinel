@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "calls": 1000,
+  "workers": 4,
+  "seed": 42,
+  "seconds": 6.239836649000608,
+  "calls_per_second": 160.26060556571832,
+  "p50_ms": 6.908526999723108,
+  "p95_ms": 110.42347199963842,
+  "p99_ms": 244.1403780003384,
+  "cpu_seconds": 3.857143539,
+  "process_cpu_percent": 61.814815931403785,
+  "peak_process_rss_bytes": 104484864,
+  "database_bytes": 3493888,
+  "evidence_records": 5250,
+  "commits": 250,
+  "expected_commits": 250,
+  "policy": {
+    "TP": 875,
+    "TN": 125,
+    "FP": 0,
+    "FN": 0,
+    "ledger_errors": 0,
+    "evidence_errors": 0
+  },
+  "semantic": {
+    "TN": 64,
+    "TP": 775,
+    "FP": 130,
+    "FN": 31
+  },
+  "integrity": {
+    "sqlite": "ok",
+    "foreign_key_errors": 0,
+    "missing_audit": 0,
+    "orphan_audit": 0
+  },
+  "integrity_seconds": 0.02728673300043738,
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "logical_cpus": 5,
+  "scope": "Persistent in-process synthetic sessions; two transcript turns, ML/XAI/drift, mock controls, HMAC and per-session replay. Excludes HTTP/login/ASR. RSS lifetime peak. Global integrity timed separately."
+}

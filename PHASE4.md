@@ -1,0 +1,4 @@
+# Bounded invariant verification
+Run `python -m src.verify --depth 7 --output verification.json` or depth 10 for expanded coverage. Nonzero exit indicates a counterexample. Run `python -m unittest discover -v` to include a deliberately broken consent gate as a negative control.
+
+The verifier explores a finite alphabet of structured events by breadth-first search, merging equivalent abstract states and replaying representative traces through the real Gate. It compares decisions, authorization state, consent, closure, ordering, ledger and request index with an independent transition specification. It reports the first discrepancy with its trace. It is not an unbounded mathematical proof, does not explore all concrete values or concurrent schedules, and excludes digest integrity and real integrations. The existing concurrency test remains separate. No third-party dependencies.

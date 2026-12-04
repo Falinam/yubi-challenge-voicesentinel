@@ -1,0 +1,14 @@
+{
+  "calls": 100000,
+  "seed": 42,
+  "seconds": 1.707,
+  "calls_per_second": 58593,
+  "p95_ms": 0.021482,
+  "p99_ms": 0.045158,
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "TP": 85730,
+  "TN": 14270,
+  "FP": 0,
+  "FN": 0
+}

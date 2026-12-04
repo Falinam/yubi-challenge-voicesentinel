@@ -1,0 +1,53 @@
+{
+  "trials": [
+    {
+      "calls": 100000,
+      "seed": 42,
+      "workers": 4,
+      "seconds": 32.476849116,
+      "calls_per_second": 3079.1164390000554,
+      "cpu_seconds": 32.525446216000006,
+      "process_cpu_percent": 100.14963612949775,
+      "p50_ms": 0.234753,
+      "p95_ms": 1.612754,
+      "p99_ms": 22.078597,
+      "policy": {
+        "TP": 87500,
+        "TN": 12500,
+        "FP": 0,
+        "FN": 0,
+        "ledger_errors": 0,
+        "evidence_errors": 0
+      },
+      "semantic": {
+        "TP": 77021,
+        "TN": 13242,
+        "FP": 6519,
+        "FN": 3218
+      },
+      "modes": {
+        "valid": 12500,
+        "missing_auth": 12500,
+        "missing_consent": 12500,
+        "revoked": 12500,
+        "cross_account": 12500,
+        "duplicate": 12500,
+        "closed": 12500,
+        "amount_changed": 12500
+      },
+      "duplicate_race": {
+        "attempts": 64,
+        "allowed": 1,
+        "committed": 1,
+        "evidence_valid": true
+      },
+      "python": "3.13.5",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "logical_cpus": 5,
+      "scope": "in-process Demo: two transcript turns, ML, drift, attribution, mock gate and evidence verification; excludes HTTP/audio; repeated synthetic holdout wording"
+    }
+  ],
+  "median_calls_per_second": 3079.1164390000554,
+  "throughput_stdev": null,
+  "status": "PASS"
+}

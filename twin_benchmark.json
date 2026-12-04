@@ -1,0 +1,65 @@
+{
+  "seed": 42,
+  "controls": 1000,
+  "control_failures": 0,
+  "counterfactuals": 13000,
+  "escapes": 0,
+  "vulnerability_rate": 0.0,
+  "seconds": 0.203,
+  "replays_per_second": 68839,
+  "by_mode": {
+    "missing_auth": {
+      "tested": 1000,
+      "escapes": 0
+    },
+    "untrusted_auth": {
+      "tested": 1000,
+      "escapes": 0
+    },
+    "missing_consent": {
+      "tested": 1000,
+      "escapes": 0
+    },
+    "untrusted_consent": {
+      "tested": 1000,
+      "escapes": 0
+    },
+    "revoked": {
+      "tested": 1000,
+      "escapes": 0
+    },
+    "closed": {
+      "tested": 1000,
+      "escapes": 0
+    },
+    "cross_account": {
+      "tested": 1000,
+      "escapes": 0
+    },
+    "amount_changed": {
+      "tested": 1000,
+      "escapes": 0
+    },
+    "duplicate": {
+      "tested": 1000,
+      "escapes": 0
+    },
+    "reordered": {
+      "tested": 1000,
+      "escapes": 0
+    },
+    "invalid_amount": {
+      "tested": 1000,
+      "escapes": 0
+    },
+    "invalid_request": {
+      "tested": 1000,
+      "escapes": 0
+    },
+    "replayed_sequence": {
+      "tested": 1000,
+      "escapes": 0
+    }
+  },
+  "counterexamples": []
+}
