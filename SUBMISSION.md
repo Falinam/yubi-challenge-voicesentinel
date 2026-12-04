@@ -2,7 +2,7 @@
 Candidate Name:Falina M
 Institution & Roll Identifier: College of Engineering Guindy, 2023103512
 GitHub Repository Link: https://github.com/Falinam/yubi-challenge-voicesentinel
-Target Commit Hash: [Supply frozen SHA externally; confirm convention with coordinator]
+Target Commit Hash: b7161f8ca2a410e5e22ebc927c7af409b9180c02
 
 ## 1. Problem Definition
 Audit autonomous financial voice agents at 100,000 daily calls. Separate uncertain semantic threats from mandatory authorization invariants. All financial operations are simulated.
